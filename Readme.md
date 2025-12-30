@@ -236,32 +236,32 @@ Your app will deploy automatically 🎯
 🚨 Common Beginner Errors
 
 ❌ 502 Bad Gateway
-	•	App not running
-	•	Port mismatch
-	•	Missing .env
+	App not running
+	Port mismatch
+	Missing .env
 
 ❌ SSH Permission Denied
-	•	Public key not added
-	•	Wrong SSH user
+	Public key not added
+	Wrong SSH user
 
 ⸻
 
-🛡️ Best Practices
-	•	❌ Never commit .env
-	•	✅ Always use Docker
-	•	✅ Use /health endpoint
-	•	✅ Deploy via CI/CD
-	•	✅ Restart via Docker only
+#### Best Practices: 
+❌ Never commit .env
+✅ Always use Docker
+✅ Use /health endpoint
+✅ Deploy via CI/CD
+✅ Restart via Docker only
 
 ⸻
 
 ✅ Final Result
 
 You now have:
-	•	🔒 HTTPS-secured app
-	•	🐳 Dockerized Node.js
-	•	🚀 Automated CI/CD
-	•	☁️ Cloud-hosted deployment
+	🔒 HTTPS-secured app
+	🐳 Dockerized Node.js
+	🚀 Automated CI/CD
+	☁️ Cloud-hosted deployment
 
 ⸻
 
